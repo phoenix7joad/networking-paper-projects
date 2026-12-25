@@ -1,0 +1,17 @@
+{
+  "name": "fault-host-loss",
+  "seconds": 30.0,
+  "rate": 1000,
+  "conns": 8,
+  "work_us": 200,
+  "fault": "host-loss",
+  "fault_windows": "10-15,20-25",
+  "no_bpf": false,
+  "server_cpu": 2,
+  "client_cpus": "0,1",
+  "out": "results",
+  "expected": [
+    "host_req"
+  ],
+  "fault_description": "2% of data segments dropped as they enter the host from the client pod (c0h ingress)"
+}

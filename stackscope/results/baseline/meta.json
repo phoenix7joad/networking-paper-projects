@@ -1,0 +1,15 @@
+{
+  "name": "baseline",
+  "seconds": 20.0,
+  "rate": 1000,
+  "conns": 8,
+  "work_us": 200,
+  "fault": null,
+  "fault_windows": "10-15,20-25",
+  "no_bpf": false,
+  "server_cpu": 2,
+  "client_cpus": "0,1",
+  "out": "results",
+  "expected": null,
+  "fault_description": null
+}

@@ -1,0 +1,19 @@
+{
+  "requests_during_fault": 9621,
+  "detected": 0.020891799189273464,
+  "correct_blame": 0.9701492537313433,
+  "blame_counts": {
+    "srv_vnic_rx": 195,
+    "cli_stack_rx": 4,
+    "srv_app": 1,
+    "cli_vnic_rx": 1
+  },
+  "false_alarm_outside": 0.0007363770250368188,
+  "median_rtt_during_us": 295.695,
+  "median_rtt_outside_us": 293.998,
+  "fault": "srv-vnic-loss",
+  "expected": [
+    "srv_vnic_rx"
+  ],
+  "x": 3.0
+}

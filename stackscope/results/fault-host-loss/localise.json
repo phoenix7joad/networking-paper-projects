@@ -1,0 +1,19 @@
+{
+  "requests_during_fault": 9666,
+  "detected": 0.021518725429339955,
+  "correct_blame": 0.9663461538461539,
+  "blame_counts": {
+    "host_req": 201,
+    "cli_stack_rx": 3,
+    "srv_app": 3,
+    "srv_stack_rx": 1
+  },
+  "false_alarm_outside": 0.001525111753878517,
+  "median_rtt_during_us": 312.297,
+  "median_rtt_outside_us": 302.339,
+  "fault": "host-loss",
+  "expected": [
+    "host_req"
+  ],
+  "x": 3.0
+}

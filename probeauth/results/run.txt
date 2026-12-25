@@ -1,0 +1,12 @@
+run with auth=off
+  10s: attacker program attached in m
+run with auth=on
+s1: link keys ready with ['10.3.12.2', '10.3.13.3']s2: link keys ready with ['10.3.12.1', '10.3.24.4']
+
+s3: link keys ready with ['10.3.13.1', '10.3.34.4']
+s4: link keys ready with ['10.3.24.2', '10.3.34.3']
+  10s: attacker program attached in m
+| Authentication | Data rate, seconds 2-10 | Data rate, seconds 14-30 | TCP retransmissions, seconds 14-30 | Route at the end | Probes from s3 rejected |
+|---|---|---|---|---|---|
+| off | 19.9 Mbit/s | 8.8 Mbit/s | 28 | path 3 | 0 |
+| on | 19.9 Mbit/s | 20.0 Mbit/s | 0 | path 2 | 219 |

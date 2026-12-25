@@ -1,0 +1,141 @@
+seed,attack,model,recall,macro_f1
+0,connect_scan,IForest,1.0,0.7446720602577752
+0,http_flood,IForest,0.54,0.6281060051807439
+0,icmp_flood,IForest,1.0,0.7446720602577752
+0,slowloris,IForest,1.0,0.7311716149678238
+0,syn_flood,IForest,1.0,0.7446720602577752
+0,syn_scan,IForest,1.0,0.7446720602577752
+0,udp_flood,IForest,0.9166666666666666,0.7256216491420131
+0,connect_scan,Autoencoders,1.0,0.9946121871662386
+0,http_flood,Autoencoders,0.0,0.4786312849162011
+0,icmp_flood,Autoencoders,1.0,0.9946121871662386
+0,slowloris,Autoencoders,1.0,0.9940479763333905
+0,syn_flood,Autoencoders,1.0,0.9946121871662386
+0,syn_scan,Autoencoders,1.0,0.9946121871662386
+0,udp_flood,Autoencoders,1.0,0.9946121871662386
+0,connect_scan,"Forest, random splits, AE labels",1.0,0.9919545737662638
+0,http_flood,"Forest, random splits, AE labels",0.0,0.4784127427693168
+0,icmp_flood,"Forest, random splits, AE labels",1.0,0.9919545737662638
+0,slowloris,"Forest, random splits, AE labels",0.9814126394052045,0.9860647600938266
+0,syn_flood,"Forest, random splits, AE labels",1.0,0.9919545737662638
+0,syn_scan,"Forest, random splits, AE labels",1.0,0.9919545737662638
+0,udp_flood,"Forest, random splits, AE labels",1.0,0.9919545737662638
+0,connect_scan,"Forest, AE-guided splits, AE labels",1.0,0.9077725071647396
+0,http_flood,"Forest, AE-guided splits, AE labels",0.09,0.5324072436177547
+0,icmp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9077725071647396
+0,slowloris,"Forest, AE-guided splits, AE labels",1.0,0.8999204301637265
+0,syn_flood,"Forest, AE-guided splits, AE labels",1.0,0.9077725071647396
+0,syn_scan,"Forest, AE-guided splits, AE labels",1.0,0.9077725071647396
+0,udp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9077725071647396
+1,connect_scan,IForest,1.0,0.821995361640332
+1,http_flood,IForest,0.41,0.6428253300548002
+1,icmp_flood,IForest,1.0,0.821995361640332
+1,slowloris,IForest,1.0,0.8100115275162765
+1,syn_flood,IForest,1.0,0.821995361640332
+1,syn_scan,IForest,1.0,0.821995361640332
+1,udp_flood,IForest,0.9966666666666667,0.8211707971384773
+1,connect_scan,Autoencoders,1.0,0.9955033902245414
+1,http_flood,Autoencoders,0.0,0.4787040916073174
+1,icmp_flood,Autoencoders,1.0,0.9955033902245414
+1,slowloris,Autoencoders,0.9962825278810409,0.9940277543259257
+1,syn_flood,Autoencoders,1.0,0.9955033902245414
+1,syn_scan,Autoencoders,1.0,0.9955033902245414
+1,udp_flood,Autoencoders,1.0,0.9955033902245414
+1,connect_scan,"Forest, random splits, AE labels",1.0,0.9748267225488918
+1,http_flood,"Forest, random splits, AE labels",0.0,0.4769510999019196
+1,icmp_flood,"Forest, random splits, AE labels",1.0,0.9748267225488918
+1,slowloris,"Forest, random splits, AE labels",1.0,0.9723059945379676
+1,syn_flood,"Forest, random splits, AE labels",1.0,0.9748267225488918
+1,syn_scan,"Forest, random splits, AE labels",1.0,0.9748267225488918
+1,udp_flood,"Forest, random splits, AE labels",0.0,0.4769510999019196
+1,connect_scan,"Forest, AE-guided splits, AE labels",1.0,0.978172781757053
+1,http_flood,"Forest, AE-guided splits, AE labels",0.0,0.47724408346170005
+1,icmp_flood,"Forest, AE-guided splits, AE labels",1.0,0.978172781757053
+1,slowloris,"Forest, AE-guided splits, AE labels",1.0,0.975970295078545
+1,syn_flood,"Forest, AE-guided splits, AE labels",1.0,0.978172781757053
+1,syn_scan,"Forest, AE-guided splits, AE labels",1.0,0.978172781757053
+1,udp_flood,"Forest, AE-guided splits, AE labels",1.0,0.978172781757053
+2,connect_scan,IForest,1.0,0.819185763399602
+2,http_flood,IForest,0.3233333333333333,0.6074166975210461
+2,icmp_flood,IForest,1.0,0.819185763399602
+2,slowloris,IForest,1.0,0.8071129579102244
+2,syn_flood,IForest,1.0,0.819185763399602
+2,syn_scan,IForest,1.0,0.819185763399602
+2,udp_flood,IForest,1.0,0.819185763399602
+2,connect_scan,Autoencoders,1.0,0.9963972815061737
+2,http_flood,Autoencoders,0.0,0.4787768779670483
+2,icmp_flood,Autoencoders,1.0,0.9963972815061737
+2,slowloris,Autoencoders,0.9962825278810409,0.9950146557270994
+2,syn_flood,Autoencoders,1.0,0.9963972815061737
+2,syn_scan,Autoencoders,1.0,0.9963972815061737
+2,udp_flood,Autoencoders,1.0,0.9963972815061737
+2,connect_scan,"Forest, random splits, AE labels",1.0,0.9928377922057988
+2,http_flood,"Forest, random splits, AE labels",0.0,0.47848561050572785
+2,icmp_flood,"Forest, random splits, AE labels",1.0,0.9928377922057988
+2,slowloris,"Forest, random splits, AE labels",1.0,0.9920907322482126
+2,syn_flood,"Forest, random splits, AE labels",1.0,0.9928377922057988
+2,syn_scan,"Forest, random splits, AE labels",1.0,0.9928377922057988
+2,udp_flood,"Forest, random splits, AE labels",1.0,0.9928377922057988
+2,connect_scan,"Forest, AE-guided splits, AE labels",1.0,0.9937236589307858
+2,http_flood,"Forest, AE-guided splits, AE labels",0.0,0.4785584578851795
+2,icmp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9937236589307858
+2,slowloris,"Forest, AE-guided splits, AE labels",1.0,0.9930677031851274
+2,syn_flood,"Forest, AE-guided splits, AE labels",1.0,0.9937236589307858
+2,syn_scan,"Forest, AE-guided splits, AE labels",1.0,0.9937236589307858
+2,udp_flood,"Forest, AE-guided splits, AE labels",0.0,0.4785584578851795
+3,connect_scan,IForest,1.0,0.7914243317272959
+3,http_flood,IForest,0.13333333333333333,0.5139498948886025
+3,icmp_flood,IForest,1.0,0.7914243317272959
+3,slowloris,IForest,1.0,0.7786163836893236
+3,syn_flood,IForest,1.0,0.7914243317272959
+3,syn_scan,IForest,1.0,0.7914243317272959
+3,udp_flood,IForest,1.0,0.7914243317272959
+3,connect_scan,Autoencoders,1.0,0.9981931827862061
+3,http_flood,Autoencoders,0.0,0.4789223897264098
+3,icmp_flood,Autoencoders,1.0,0.9981931827862061
+3,slowloris,Autoencoders,0.9739776951672863,0.9909022967618478
+3,syn_flood,Autoencoders,1.0,0.9981931827862061
+3,syn_scan,Autoencoders,1.0,0.9981931827862061
+3,udp_flood,Autoencoders,1.0,0.9981931827862061
+3,connect_scan,"Forest, random splits, AE labels",1.0,0.8677572336243544
+3,http_flood,"Forest, random splits, AE labels",0.0,0.4651862464183381
+3,icmp_flood,"Forest, random splits, AE labels",1.0,0.8677572336243544
+3,slowloris,"Forest, random splits, AE labels",1.0,0.8576248056373441
+3,syn_flood,"Forest, random splits, AE labels",1.0,0.8677572336243544
+3,syn_scan,"Forest, random splits, AE labels",1.0,0.8677572336243544
+3,udp_flood,"Forest, random splits, AE labels",1.0,0.8677572336243544
+3,connect_scan,"Forest, AE-guided splits, AE labels",1.0,0.9225594742154213
+3,http_flood,"Forest, AE-guided splits, AE labels",0.0,0.47184493491794
+3,icmp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9225594742154213
+3,slowloris,"Forest, AE-guided splits, AE labels",1.0,0.9157160221240912
+3,syn_flood,"Forest, AE-guided splits, AE labels",1.0,0.9225594742154213
+3,syn_scan,"Forest, AE-guided splits, AE labels",1.0,0.9225594742154213
+3,udp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9225594742154213
+4,connect_scan,IForest,1.0,0.7578562937843563
+4,http_flood,IForest,0.51,0.6294479293846723
+4,icmp_flood,IForest,1.0,0.7578562937843563
+4,slowloris,IForest,1.0,0.7444867198454972
+4,syn_flood,IForest,1.0,0.7578562937843563
+4,syn_scan,IForest,1.0,0.7578562937843563
+4,udp_flood,IForest,1.0,0.7578562937843563
+4,connect_scan,Autoencoders,1.0,0.9919545737662638
+4,http_flood,Autoencoders,0.0,0.4784127427693168
+4,icmp_flood,Autoencoders,1.0,0.9919545737662638
+4,slowloris,Autoencoders,1.0,0.9911170452857927
+4,syn_flood,Autoencoders,1.0,0.9919545737662638
+4,syn_scan,Autoencoders,1.0,0.9919545737662638
+4,udp_flood,Autoencoders,1.0,0.9919545737662638
+4,connect_scan,"Forest, random splits, AE labels",1.0,0.9331204162330726
+4,http_flood,"Forest, random splits, AE labels",0.0,0.47296343357334464
+4,icmp_flood,"Forest, random splits, AE labels",1.0,0.9331204162330726
+4,slowloris,"Forest, random splits, AE labels",1.0,0.9270540659691285
+4,syn_flood,"Forest, random splits, AE labels",1.0,0.9331204162330726
+4,syn_scan,"Forest, random splits, AE labels",1.0,0.9331204162330726
+4,udp_flood,"Forest, random splits, AE labels",1.0,0.9331204162330726
+4,connect_scan,"Forest, AE-guided splits, AE labels",1.0,0.9928377922057988
+4,http_flood,"Forest, AE-guided splits, AE labels",0.0,0.47848561050572785
+4,icmp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9928377922057988
+4,slowloris,"Forest, AE-guided splits, AE labels",1.0,0.9920907322482126
+4,syn_flood,"Forest, AE-guided splits, AE labels",1.0,0.9928377922057988
+4,syn_scan,"Forest, AE-guided splits, AE labels",1.0,0.9928377922057988
+4,udp_flood,"Forest, AE-guided splits, AE labels",1.0,0.9928377922057988

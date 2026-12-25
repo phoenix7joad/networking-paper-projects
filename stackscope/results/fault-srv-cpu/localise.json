@@ -1,0 +1,18 @@
+{
+  "requests_during_fault": 10004,
+  "detected": 0.12584966013594562,
+  "correct_blame": 1.0,
+  "blame_counts": {
+    "srv_stack_rx": 1259
+  },
+  "false_alarm_outside": 0.0009474182851729038,
+  "median_rtt_during_us": 286.087,
+  "median_rtt_outside_us": 297.632,
+  "fault": "srv-cpu",
+  "expected": [
+    "srv_stack_rx",
+    "srv_app",
+    "srv_stack_tx"
+  ],
+  "x": 3.0
+}

@@ -1,0 +1,17 @@
+{
+  "name": "fault-srv-vnic-loss",
+  "seconds": 30.0,
+  "rate": 1000,
+  "conns": 8,
+  "work_us": 200,
+  "fault": "srv-vnic-loss",
+  "fault_windows": "10-15,20-25",
+  "no_bpf": false,
+  "server_cpu": 2,
+  "client_cpus": "0,1",
+  "out": "results",
+  "expected": [
+    "srv_vnic_rx"
+  ],
+  "fault_description": "2% of data segments dropped on the host side of the server pod's veth (s0h egress)"
+}

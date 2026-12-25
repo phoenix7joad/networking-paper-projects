@@ -1,0 +1,16 @@
+{
+  "requests_during_fault": 9999,
+  "detected": 0.9982998299829983,
+  "correct_blame": 1.0,
+  "blame_counts": {
+    "srv_app": 9982
+  },
+  "false_alarm_outside": 0.0019470609903699417,
+  "median_rtt_during_us": 5413.28,
+  "median_rtt_outside_us": 300.888,
+  "fault": "srv-app-wait",
+  "expected": [
+    "srv_app"
+  ],
+  "x": 3.0
+}

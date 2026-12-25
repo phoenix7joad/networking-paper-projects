@@ -1,0 +1,17 @@
+{
+  "name": "fault-cli-vnic-loss",
+  "seconds": 30.0,
+  "rate": 1000,
+  "conns": 8,
+  "work_us": 200,
+  "fault": "cli-vnic-loss",
+  "fault_windows": "10-15,20-25",
+  "no_bpf": false,
+  "server_cpu": 2,
+  "client_cpus": "0,1",
+  "out": "results",
+  "expected": [
+    "cli_vnic_tx"
+  ],
+  "fault_description": "2% of data segments dropped as they leave the client pod (c0 egress)"
+}

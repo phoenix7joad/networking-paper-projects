@@ -1,0 +1,5 @@
+results/*/stamps.csv
+results/*/client.jsonl
+results/*/server.jsonl
+bpf/*.o
+__pycache__/

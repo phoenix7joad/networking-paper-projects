@@ -1,0 +1,17 @@
+{
+  "name": "fault-srv-app-wait",
+  "seconds": 30.0,
+  "rate": 1000,
+  "conns": 8,
+  "work_us": 200,
+  "fault": "srv-app-wait",
+  "fault_windows": "10-15,20-25",
+  "no_bpf": false,
+  "server_cpu": 2,
+  "client_cpus": "0,1",
+  "out": "results",
+  "expected": [
+    "srv_app"
+  ],
+  "fault_description": "each request waits 5 ms longer inside the server application, as if a database it calls had slowed down"
+}

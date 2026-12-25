@@ -1,0 +1,17 @@
+{
+  "requests_during_fault": 9725,
+  "detected": 0.02046272493573265,
+  "correct_blame": 0.9849246231155779,
+  "blame_counts": {
+    "cli_vnic_tx": 196,
+    "cli_stack_rx": 3
+  },
+  "false_alarm_outside": 0.0016830589596591805,
+  "median_rtt_during_us": 291.353,
+  "median_rtt_outside_us": 294.159,
+  "fault": "cli-vnic-loss",
+  "expected": [
+    "cli_vnic_tx"
+  ],
+  "x": 3.0
+}

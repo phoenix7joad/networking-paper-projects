@@ -1,0 +1,45 @@
+ 10.1s culprit a1 starts sending 100Mbit/s of UDP to b1
+ 10.8s phase 1 flags a2 10.244.1.12:45522 -> 10.244.2.12:7000: rtt 55.495 ms, threshold 2.11 ms
+{
+  "trigger": {
+    "t": 10.76,
+    "pod": "a2",
+    "conn": "10.244.1.12:45522 -> 10.244.2.12:7000",
+    "baseline_ms": 0.106,
+    "threshold_ms": 2.106,
+    "rtt_ms": 55.495
+  },
+  "underlay_rtt_ms": {
+    "baseline": 0.051,
+    "now": 104.823
+  },
+  "location": "network between h1 and h2",
+  "switch_queue": {
+    "dropped": 55893,
+    "backlog": "657732b"
+  },
+  "top_outer_flows": [
+    {
+      "outer": "h1:42446 -> h2:4789 proto 17",
+      "mbit_s": 45.1,
+      "share": 1.0,
+      "inner": "a1:42489 -> b1:5201 proto 17",
+      "pod": "a1"
+    },
+    {
+      "outer": "h1:45921 -> h2:4789 proto 17",
+      "mbit_s": 0.0,
+      "share": 0.0,
+      "inner": "a2:45522 -> b2:7000 proto 6",
+      "pod": "a2"
+    }
+  ],
+  "capture_bytes": {
+    "sw-s2.pcap": 1139640,
+    "h1-u1.pcap": 2534712
+  }
+}
+victim latency before the fault: median 0.16 ms, p99 0.42 ms, 2000 requests
+victim latency during the fault: median 104.85 ms, p99 106.88 ms, 123 requests
+victim latency after the fault: median 0.19 ms, p99 0.39 ms, 1600 requests
+data kept: phase 1 12 kB, phase 2 3.7 MB, recording everything on h1 alone 15.0 MB

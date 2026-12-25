@@ -1,0 +1,19 @@
+{
+  "name": "fault-srv-cpu",
+  "seconds": 30.0,
+  "rate": 1000,
+  "conns": 8,
+  "work_us": 200,
+  "fault": "srv-cpu",
+  "fault_windows": "10-15,20-25",
+  "no_bpf": false,
+  "server_cpu": 2,
+  "client_cpus": "0,1",
+  "out": "results",
+  "expected": [
+    "srv_stack_rx",
+    "srv_app",
+    "srv_stack_tx"
+  ],
+  "fault_description": "two busy loops pinned to the server's CPU"
+}

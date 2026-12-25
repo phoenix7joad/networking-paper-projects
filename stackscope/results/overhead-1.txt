@@ -1,0 +1,5 @@
+                with eBPF  without eBPF  change %
+requests_per_s     4265.1        4403.5      -3.1
+p50_us             1785.2        1759.1       1.5
+p99_us             4916.1        4546.9       8.1
+p999_us            7720.9        7249.7       6.5
